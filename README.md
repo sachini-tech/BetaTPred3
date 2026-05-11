@@ -3,7 +3,7 @@
 Welcome to the official repository for BetaTPred3, a comprehensive in silico platform for analyzing, predicting, and designing β-turns in proteins. This resource is designed to support researchers in structural biology, protein engineering, and computational drug discovery.
 
 Web Server: https://webs.iiitd.edu.in/raghava/betatpred3/
-Algorithm Details: http://crdd.osdd.net/raghava/betatpred3/algo.html
+ZENODO : https://doi.org/10.5281/zenodo.20093999
 
 ## Citation
 
